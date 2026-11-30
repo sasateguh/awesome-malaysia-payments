@@ -23,8 +23,8 @@
 
 ## Alat dan rujukan pelbagai gateway
 
-- [afu-it/malaysia-payment-gateway](https://github.com/afu-it/malaysia-payment-gateway) - ★ 77 · tiada lesen · 2026-10 — Agent skills for implementing Malaysia payment gateway integrations.
-- [afu-it/mpg](https://github.com/afu-it/mpg) - ★ 11 · lesen lain · 2026-11 — Compare fees of 81 Malaysian payment gateways (FPX, card, e-wallet, DuitNow QR, BNPL), straight from official pricing pages. Free JSON API and MCP server.
+- [afu-it/malaysia-payment-gateway](https://github.com/afu-it/malaysia-payment-gateway) - ★ 79 · tiada lesen · 2026-10 — Agent skills for implementing Malaysia payment gateway integrations.
+- [afu-it/mpg](https://github.com/afu-it/mpg) - ★ 12 · lesen lain · 2026-11 — Compare fees of 81 Malaysian payment gateways (FPX, card, e-wallet, DuitNow QR, BNPL), straight from official pricing pages. Free JSON API and MCP server.
 - [deadboy18/malaysia-pay-kit](https://github.com/deadboy18/malaysia-pay-kit) - ★ 4 · MIT · 2026-05 — Malaysian payment integration toolkit — bank codes, DuitNow QR acquirers, FPX IDs, validators, 479 icons. All verified against PayNet, BNM & official sources.
 - [EquilibriumTechx/qr-pay-gateway](https://github.com/EquilibriumTechx/qr-pay-gateway) - ★ 8 · GPL-3.0 · 2024-01 — Malaysian QR Pay plugin, woocommerce manual payment gateway, Touch 'n Go, Grab, Boost, Shopee Pay.
 
@@ -56,6 +56,7 @@
 
 ## iPay88
 
+- [mage2pro/ipay88](https://github.com/mage2pro/ipay88) - ★ 7 · tiada lesen · 2026-11 — iPay88 integration with Magento 2.
 - [karyamedia/ipay88](https://github.com/karyamedia/ipay88) - ★ 18 · tiada lesen · 2025-02 — Ipay88 PHP Package.
 
 ## Fiuu (Razer Merchant Services, MOLPay)
