@@ -48,7 +48,7 @@
 
 ## CHIP
 
-- [CHIPAsia/chip-php-sdk](https://github.com/CHIPAsia/chip-php-sdk) - ★ 8 · tiada lesen · 2026-11 — Official PHP SDK for the CHIP Collect API — accept payments, manage purchases, clients, webhooks, and more.
+- [CHIPAsia/chip-php-sdk](https://github.com/CHIPAsia/chip-php-sdk) - ★ 9 · tiada lesen · 2026-11 — Official PHP SDK for the CHIP Collect API — accept payments, manage purchases, clients, webhooks, and more.
 
 ## senangPay
 
