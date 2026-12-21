@@ -31,7 +31,7 @@
 ## Billplz
 
 - [jomweb/billplz](https://github.com/jomweb/billplz) - ★ 77 · MIT · 2026-03 — PHP framework agnostic library for working with BillPlz API v3 and beyond...
-- [Billplz/Billplz-for-WooCommerce](https://github.com/Billplz/Billplz-for-WooCommerce) - ★ 10 · GPL-3.0 · 2026-11 — Billplz for WooCommerce.
+- [Billplz/Billplz-for-WooCommerce](https://github.com/Billplz/Billplz-for-WooCommerce) - ★ 10 · GPL-3.0 · 2026-12 — Billplz for WooCommerce.
 - [syamilmj/billplz](https://github.com/syamilmj/billplz) - ★ 8 · MIT · 2026-08 — Ruby gem to interface with the Billplz API.
 - [Billplz/Billplz-for-GiveWP](https://github.com/Billplz/Billplz-for-GiveWP) - ★ 6 · no license · 2026-08 — Accept Payment using Billplz by using this plugin.
 - [jomweb/billplz-laravel](https://github.com/jomweb/billplz-laravel) - ★ 36 · MIT · 2024-03 — Billplz adapter for Laravel.
@@ -91,9 +91,9 @@
 ## DuitNow and FPX
 
 - [zarulizham/laravel-duitnow](https://github.com/zarulizham/laravel-duitnow) - ★ 10 · MIT · 2026-06 — Laravel wrapper for DuitNow Integration.
+- [shahrulestar/tukarqr](https://github.com/shahrulestar/tukarqr) - ★ 5 · MIT · 2026-12 — Convert blurry, unclear, or camera-taken DuitNow QR images into clean, and rescannable digital QR codes for payments.
 - [zarulizham/laravel-ambank-duitnow-qr](https://github.com/zarulizham/laravel-ambank-duitnow-qr) - ★ 5 · MIT · 2026-12 — AmBank Malaysia's National QR Payment wrapper for Laravel.
 - [Jagdish-J-P/fpx-payment](https://github.com/Jagdish-J-P/fpx-payment) - ★ 15 · MIT · 2025-08 — FPX Payment Gateway Integration in laravel.
-- [shahrulestar/tukarqr](https://github.com/shahrulestar/tukarqr) - ★ 5 · MIT · 2026-11 — Convert blurry, unclear, or camera-taken DuitNow QR images into clean, and rescannable digital QR codes for payments.
 - [natsu90/duitnowqr-chip](https://github.com/natsu90/duitnowqr-chip) - ★ 13 · no license · 2025-03 — DuitNowQR Hardwareless Soundbox.
 
 ## How the ranking works
